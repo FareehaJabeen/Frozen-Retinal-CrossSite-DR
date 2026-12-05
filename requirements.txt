@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+xgboost
+matplotlib
+pillow
+tqdm
+torch
+torchvision
+timm
+transformers
+huggingface_hub
