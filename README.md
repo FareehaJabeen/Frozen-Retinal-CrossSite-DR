@@ -31,7 +31,7 @@ The datasets are not redistributed here. Download them from their original sourc
 - Messidor-2 with the adjudicated grades of Krause et al. (2018), 1,744 gradable images
 - DeepDRiD regular fundus images (Liu et al., 2022): <https://github.com/deepdrdoc/DeepDRiD>
 
-`splits/` lists the image identifiers, grades and train/test assignment used in the paper, so that the same splits can be rebuilt without rerunning `01_prepare_DR5.ipynb`.
+The train/test splits used in the paper are rebuilt exactly by `01_prepare_DR5.ipynb` (fixed partitions and seed 42). The list of test images removed as duplicates (`dup_flags.csv`) is produced by `02_extract_embeddings.ipynb`.
 
 ## Pretrained weights
 
